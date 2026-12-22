@@ -2,7 +2,7 @@ import json, base64, re, os, sys
 sys.path.insert(0,'.')
 from script import S
 HERE=os.path.dirname(os.path.abspath(__file__))
-OUT=os.path.join(HERE,'..','TWW 2027 Kick-Off - Jaya Suria Prakash (ft. Muthusamy).html')
+OUT=os.path.join(HERE,'..','index.html')
 src=open('deck.src.html',encoding='utf-8').read()
 aud=json.load(open('audio.json'))
 KEEP={'coughs':'(coughs)','coughs loudly':'(coughs)','exhausted sigh':'(sighs)','sighs':'(sighs)','laughs':'(laughs)','laughs hysterically':'(laughs)','laughing':''}
