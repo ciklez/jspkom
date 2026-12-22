@@ -1,0 +1,292 @@
+<svg id="genie" viewBox="0 0 400 600" xmlns="http://www.w3.org/2000/svg" overflow="visible">
+<!-- Muthusamy v2. Art is drawn in a 600-wide "character space" (body centre x=300, lamp at 450,760)
+     and mapped into this 400x600 viewBox by the .gnmap transform: x' = 200+(x-300)*.8, y' = (y-40)*.8 -->
+<defs>
+  <radialGradient id="gnSkinT" cx=".38" cy=".26" r=".85"><stop offset="0" stop-color="#e4d9ff"/><stop offset=".33" stop-color="#ae98f7"/><stop offset=".78" stop-color="#7a5ddb"/><stop offset="1" stop-color="#5a3fbf"/></radialGradient>
+  <radialGradient id="gnSkinH" cx=".4" cy=".3" r=".8"><stop offset="0" stop-color="#e8dfff"/><stop offset=".45" stop-color="#ae98f7"/><stop offset="1" stop-color="#6c4fd0"/></radialGradient>
+  <radialGradient id="gnSkinJ" cx=".45" cy=".15" r=".95"><stop offset="0" stop-color="#b8a4fa"/><stop offset=".6" stop-color="#9479ec"/><stop offset="1" stop-color="#6245c8"/></radialGradient>
+  <radialGradient id="gnSkinL" cx=".3" cy=".35" r=".95"><stop offset="0" stop-color="#d9ccff"/><stop offset=".5" stop-color="#a28af3"/><stop offset="1" stop-color="#6a4ecf"/></radialGradient>
+  <linearGradient id="gnTail" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8d72e8"/><stop offset=".5" stop-color="#7a5fdc"/><stop offset="1" stop-color="#cdbfff"/></linearGradient>
+  <linearGradient id="gnGold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3b0"/><stop offset=".3" stop-color="#f6c945"/><stop offset=".72" stop-color="#c88a14"/><stop offset="1" stop-color="#ffd96a"/></linearGradient>
+  <linearGradient id="gnSash" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2394f"/><stop offset="1" stop-color="#7c1026"/></linearGradient>
+  <linearGradient id="gnVest" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0ff70"/><stop offset=".6" stop-color="#c6e92a"/><stop offset="1" stop-color="#8fb410"/></linearGradient>
+  <linearGradient id="gnHair" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3d2c7e"/><stop offset="1" stop-color="#140b33"/></linearGradient>
+  <radialGradient id="gnLampGlow"><stop offset="0" stop-color="#ffe9a0" stop-opacity=".55"/><stop offset="1" stop-color="#ffb84a" stop-opacity="0"/></radialGradient>
+  <radialGradient id="gnAura"><stop offset="0" stop-color="#9b7bff" stop-opacity=".38"/><stop offset="1" stop-color="#9b7bff" stop-opacity="0"/></radialGradient>
+  <filter id="gnDrop" x="-40%" y="-30%" width="180%" height="170%"><feDropShadow dx="0" dy="10" stdDeviation="9" flood-color="#0a0526" flood-opacity=".5"/></filter>
+  <filter id="gnBlur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="11"/></filter>
+
+  <path id="gnTorso" d="M 300 250 C 372 246 436 268 450 336 C 462 398 420 462 356 508 L 244 508 C 180 462 138 398 150 336 C 164 268 228 246 300 250 Z"/>
+  <path id="gnHead" d="M 300 128 C 342 128 366 158 366 198 C 366 222 362 240 354 254 L 246 254 C 238 240 234 222 234 198 C 234 158 258 128 300 128 Z"/>
+  <path id="gnJaw" d="M 238 224 C 230 266 260 310 300 312 C 340 310 370 266 362 224 Z"/>
+  <path id="gnEarL" d="M 240 186 C 222 172 204 165 190 169 C 203 188 220 214 242 222 Z"/>
+  <path id="gnEarR" d="M 360 186 C 378 172 396 165 410 169 C 397 188 380 214 358 222 Z"/>
+  <path id="gnUArm" d="M -44 0 C -60 38 -52 80 -32 112 L 32 112 C 44 76 50 36 42 0 C 38 -36 -40 -36 -44 0 Z"/>
+  <path id="gnFArm" d="M -31 -6 C -37 30 -31 66 -24 92 L 24 92 C 31 66 37 30 31 -6 C 26 -28 -26 -28 -31 -6 Z"/>
+  <rect id="gnCuff" x="-28" y="68" width="56" height="27" rx="8"/>
+  <g id="gnHOpen">
+    <path d="M -21 0 C -25 16 -24 34 -17 46 L 17 46 C 24 34 25 16 21 0 Z"/>
+    <rect x="-19" y="36" width="10" height="30" rx="5" transform="rotate(12 -14 40)"/>
+    <rect x="-9" y="38" width="10" height="35" rx="5" transform="rotate(4 -4 40)"/>
+    <rect x="1" y="38" width="10" height="34" rx="5" transform="rotate(-4 6 40)"/>
+    <rect x="10" y="36" width="9" height="28" rx="4.5" transform="rotate(-12 14 40)"/>
+    <rect x="-6" y="-4" width="12" height="30" rx="6" transform="translate(-20 12) rotate(55)"/>
+  </g>
+  <g id="gnHPoint">
+    <path d="M -20 0 C -24 14 -22 32 -15 42 L 16 42 C 23 32 24 14 20 0 Z"/>
+    <rect x="-1" y="28" width="11" height="44" rx="5.5"/>
+    <circle cx="-12" cy="42" r="8"/><circle cx="-3" cy="46" r="7"/>
+    <rect x="-6" y="-4" width="12" height="24" rx="6" transform="translate(-19 14) rotate(70)"/>
+  </g>
+  <g id="gnHFist">
+    <path d="M -21 0 C -25 16 -24 32 -17 42 L 17 42 C 24 32 25 16 21 0 Z"/>
+    <circle cx="-13" cy="42" r="8"/><circle cx="-4" cy="46" r="8"/><circle cx="6" cy="46" r="8"/><circle cx="15" cy="42" r="7"/>
+    <rect x="-6" y="-4" width="12" height="24" rx="6" transform="translate(-19 16) rotate(72)"/>
+  </g>
+  <g id="gnHThumb">
+    <path d="M -21 0 C -25 16 -24 32 -17 42 L 17 42 C 24 32 25 16 21 0 Z"/>
+    <circle cx="-13" cy="42" r="8"/><circle cx="-4" cy="46" r="8"/><circle cx="6" cy="46" r="8"/><circle cx="15" cy="42" r="7"/>
+    <rect x="-6.5" y="-4" width="13" height="36" rx="6.5" transform="translate(-18 18) rotate(90)"/>
+  </g>
+  <path id="gnVL" d="M 190 274 L 236 258 C 246 330 254 420 260 520 L 210 520 C 202 430 196 350 190 274 Z"/>
+  <path id="gnVR" d="M 410 274 L 364 258 C 354 330 346 420 340 520 L 390 520 C 398 430 404 350 410 274 Z"/>
+
+  <clipPath id="gnTorsoClip"><use href="#gnTorso"/></clipPath>
+  <clipPath id="gnHeadClip"><use href="#gnHead"/></clipPath>
+  <clipPath id="gnVestClip"><use href="#gnVL"/><use href="#gnVR"/></clipPath>
+  <clipPath id="gnEyeL"><ellipse cx="276" cy="192" rx="16" ry="21"/></clipPath>
+  <clipPath id="gnEyeR"><ellipse cx="324" cy="192" rx="16" ry="21"/></clipPath>
+  <clipPath id="gnCAh"><path d="M -30 -2 C -14 4 14 4 30 -2 C 31 26 18 44 0 46 C -18 44 -31 26 -30 -2 Z"/></clipPath>
+  <clipPath id="gnCOh"><path d="M 0 -4 C 14 -4 19 10 19 20 C 19 32 10 40 0 40 C -10 40 -19 32 -19 20 C -19 10 -14 -4 0 -4 Z"/></clipPath>
+  <clipPath id="gnCEe"><path d="M -34 -2 C -16 2 16 2 34 -2 C 30 12 16 19 0 19 C -16 19 -30 12 -34 -2 Z"/></clipPath>
+  <clipPath id="gnCGrin"><path d="M -38 -6 C -18 3 18 3 38 -6 C 34 18 18 32 0 32 C -18 32 -34 18 -38 -6 Z"/></clipPath>
+</defs>
+<style>
+  #g_genieAll{transform-box:view-box;transform-origin:269px 545px}
+  #g_lamp{transform-box:view-box;transform-origin:320px 570px}
+  .gno{fill:#1c1240;stroke:#1c1240;stroke-width:7;stroke-linejoin:round}
+  .gns{fill:url(#gnSkinL)}
+  .gnhl{fill:none;stroke:#fff;stroke-opacity:.28;stroke-width:6;stroke-linecap:round}
+  .gnsh{fill:none;stroke:#2a1876;stroke-opacity:.25;stroke-width:7;stroke-linecap:round}
+  .gnf{fill:none;stroke:#1c1240;stroke-opacity:.55;stroke-width:2.2;stroke-linecap:round}
+  .gnl{fill:none;stroke:#1c1240;stroke-linecap:round;stroke-linejoin:round}
+</style>
+
+<g id="g_genieAll">
+ <g id="g_gfloat">
+ <g class="gnmap" transform="translate(200 -32) scale(.8) translate(-300 0)">
+  <ellipse cx="300" cy="380" rx="260" ry="300" fill="url(#gnAura)"/>
+
+  <!-- smoke tail: path rebuilt every frame by the rig -->
+  <g id="g_tailW">
+    <path id="g_tailGlow" fill="#b49dff" opacity=".55" filter="url(#gnBlur)"/>
+    <path id="g_tailOl" class="gno"/>
+    <path id="g_tailFill" fill="url(#gnTail)"/>
+    <path id="g_tailHi" fill="none" stroke="#fff" stroke-opacity=".26" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <!-- topknot ponytail: spring chain -->
+  <g id="g_topknot">
+    <path id="g_ptOl" class="gno"/>
+    <path id="g_ptFill" fill="url(#gnHair)"/>
+    <path id="g_ptHi" fill="none" stroke="#a594ff" stroke-opacity=".6" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+
+  <g id="g_body" filter="url(#gnDrop)">
+   <!-- upper arms sit behind the torso -->
+   <g id="g_armL">
+     <use class="gno" href="#gnUArm"/><use class="gns" href="#gnUArm"/>
+     <path d="M -24 8 C -34 38 -32 72 -22 100" class="gnhl"/><path d="M 26 22 C 32 52 30 82 22 104" class="gnsh"/>
+   </g>
+   <g id="g_armR">
+     <use class="gno" href="#gnUArm"/><use class="gns" href="#gnUArm"/>
+     <path d="M -24 8 C -34 38 -32 72 -22 100" class="gnhl"/><path d="M 26 22 C 32 52 30 82 22 104" class="gnsh"/>
+   </g>
+
+   <!-- torso -->
+   <g id="g_torso">
+     <use class="gno" href="#gnTorso"/>
+     <use href="#gnTorso" fill="url(#gnSkinT)"/>
+     <g clip-path="url(#gnTorsoClip)">
+       <ellipse cx="300" cy="300" rx="80" ry="30" fill="#2a1876" opacity=".33"/>
+       <ellipse cx="238" cy="322" rx="56" ry="34" fill="#fff" opacity=".17"/>
+       <ellipse cx="364" cy="322" rx="48" ry="28" fill="#fff" opacity=".08"/>
+       <path d="M 150 380 C 170 470 230 512 300 512 C 370 512 430 470 450 380 L 460 530 L 140 530 Z" fill="#2a1876" opacity=".2"/>
+       <path d="M 226 372 C 254 394 284 392 300 378 C 316 392 346 394 374 372" class="gnl" stroke-opacity=".42" stroke-width="3.2"/>
+       <path d="M 300 394 L 300 470" class="gnl" stroke-opacity=".18" stroke-width="2.5"/>
+       <path d="M 278 428 C 288 432 312 432 322 428 M 282 456 C 292 460 308 460 318 456" class="gnl" stroke-opacity=".14" stroke-width="2.5"/>
+       <use href="#gnVL" fill="url(#gnVest)"/><use href="#gnVR" fill="url(#gnVest)"/>
+       <g clip-path="url(#gnVestClip)">
+         <rect x="140" y="418" width="320" height="18" fill="#eef2f8"/><rect x="140" y="425" width="320" height="3" fill="#9aa3b5"/>
+         <rect x="140" y="462" width="320" height="18" fill="#eef2f8"/><rect x="140" y="469" width="320" height="3" fill="#9aa3b5"/>
+         <path d="M 140 300 L 240 270 L 250 300 L 140 330 Z M 460 300 L 360 270 L 350 300 L 460 330 Z" fill="#fff" opacity=".18"/>
+       </g>
+       <use href="#gnVL" class="gnl" stroke-width="3.2"/><use href="#gnVR" class="gnl" stroke-width="3.2"/>
+       <g transform="translate(376 352)">
+         <path d="M 0 -15 L 14 9 L -14 9 Z" fill="#d42a3c" stroke="#1c1240" stroke-width="2.2" stroke-linejoin="round"/>
+         <text y="24" font-size="9.5" font-weight="800" text-anchor="middle" fill="#1c1240" font-family="Arial">SSHE</text>
+       </g>
+     </g>
+     <use href="#gnTorso" fill="none" stroke="#1c1240" stroke-width="3.5"/>
+     <path d="M 236 494 C 268 508 332 508 364 494 L 370 528 C 334 544 266 544 230 528 Z" fill="url(#gnSash)" stroke="#1c1240" stroke-width="3.5" stroke-linejoin="round"/>
+     <path d="M 240 512 C 270 524 330 524 360 512" fill="none" stroke="#ff8a98" stroke-opacity=".35" stroke-width="3"/>
+     <path d="M 300 502 L 317 533 L 283 533 Z" fill="url(#gnGold)" stroke="#1c1240" stroke-width="2.6" stroke-linejoin="round"/>
+   </g>
+
+   <!-- head -->
+   <g id="g_head">
+     <g id="g_ears">
+       <use class="gno" href="#gnEarL"/><use href="#gnEarL" fill="url(#gnSkinH)"/>
+       <path d="M 234 196 C 222 186 210 180 202 180" class="gnl" stroke-opacity=".35" stroke-width="2.5"/>
+       <use class="gno" href="#gnEarR"/><use href="#gnEarR" fill="url(#gnSkinH)"/>
+       <path d="M 366 196 C 378 186 390 180 398 180" class="gnl" stroke-opacity=".35" stroke-width="2.5"/>
+       <circle cx="230" cy="228" r="8.5" fill="none" stroke="#1c1240" stroke-width="6.5"/>
+       <circle cx="230" cy="228" r="8.5" fill="none" stroke="url(#gnGold)" stroke-width="3.6"/>
+     </g>
+     <g class="g_jaw"><use class="gno" href="#gnJaw"/></g>
+     <use class="gno" href="#gnHead"/>
+     <g class="g_jaw">
+       <use href="#gnJaw" fill="url(#gnSkinJ)"/>
+       <path d="M 290 298 C 296 302 304 302 310 298" class="gnl" stroke-opacity=".35" stroke-width="2.5"/>
+     </g>
+     <use href="#gnHead" fill="url(#gnSkinH)"/>
+     <g clip-path="url(#gnHeadClip)">
+       <ellipse cx="284" cy="154" rx="28" ry="13" fill="#fff" opacity=".32"/>
+       <ellipse cx="356" cy="210" rx="16" ry="40" fill="#3a2391" opacity=".18"/>
+     </g>
+     <ellipse cx="300" cy="134" rx="11" ry="6.5" fill="url(#gnGold)" stroke="#1c1240" stroke-width="2.5"/>
+
+     <g id="g_face">
+       <g id="g_cheeks">
+         <ellipse cx="254" cy="238" rx="15" ry="9" fill="#ff8fd0" opacity=".28"/>
+         <ellipse cx="346" cy="238" rx="15" ry="9" fill="#ff8fd0" opacity=".28"/>
+       </g>
+       <g id="g_eyes">
+         <g clip-path="url(#gnEyeL)">
+           <ellipse cx="276" cy="192" rx="16" ry="21" fill="#fff"/>
+           <ellipse cx="276" cy="186" rx="16" ry="8" fill="#d9d2ff" opacity=".6"/>
+           <g id="g_pupL"><ellipse cx="278" cy="195" rx="6.5" ry="8.5" fill="#1a1035"/><circle cx="280.5" cy="191" r="2.3" fill="#fff"/></g>
+           <rect id="g_lidL" x="258" y="168" width="36" height="0" fill="#a089f2"/>
+           <path id="g_lidLineL" d="M 258 168 L 294 168" class="gnl" stroke-width="2.6"/>
+           <rect id="g_llidL" x="258" y="214" width="36" height="0" fill="#9a82ee"/>
+         </g>
+         <ellipse cx="276" cy="192" rx="16" ry="21" fill="none" stroke="#1c1240" stroke-width="3"/>
+         <g clip-path="url(#gnEyeR)">
+           <ellipse cx="324" cy="192" rx="16" ry="21" fill="#fff"/>
+           <ellipse cx="324" cy="186" rx="16" ry="8" fill="#d9d2ff" opacity=".6"/>
+           <g id="g_pupR"><ellipse cx="322" cy="195" rx="6.5" ry="8.5" fill="#1a1035"/><circle cx="324.5" cy="191" r="2.3" fill="#fff"/></g>
+           <rect id="g_lidR" x="306" y="168" width="36" height="0" fill="#a089f2"/>
+           <path id="g_lidLineR" d="M 306 168 L 342 168" class="gnl" stroke-width="2.6"/>
+           <rect id="g_llidR" x="306" y="214" width="36" height="0" fill="#9a82ee"/>
+         </g>
+         <ellipse cx="324" cy="192" rx="16" ry="21" fill="none" stroke="#1c1240" stroke-width="3"/>
+       </g>
+       <g id="g_eyebrows">
+         <path id="g_browL" d="M 252 170 C 256 150 284 142 296 155 C 284 153 268 156 258 174 Z" fill="url(#gnHair)" stroke="#1c1240" stroke-width="2" stroke-linejoin="round"/>
+         <path id="g_browR" d="M 348 170 C 344 150 316 142 304 155 C 316 153 332 156 342 174 Z" fill="url(#gnHair)" stroke="#1c1240" stroke-width="2" stroke-linejoin="round"/>
+       </g>
+
+       <!-- mouth: 5 viseme shapes -->
+       <g id="g_mouth" transform="translate(300 262)">
+         <g id="g_m_rest">
+           <path d="M -30 0 C -14 13 14 13 30 0" class="gnl" stroke-width="4.5"/>
+           <path d="M -34 -4 C -31 0 -30 1 -27 2 M 34 -4 C 31 0 30 1 27 2" class="gnl" stroke-width="3"/>
+           <path d="M -12 18 C -4 22 4 22 12 18" class="gnl" stroke-opacity=".3" stroke-width="2.5"/>
+         </g>
+         <g id="g_m_ah" style="display:none">
+           <path d="M -30 -2 C -14 4 14 4 30 -2 C 31 26 18 44 0 46 C -18 44 -31 26 -30 -2 Z" fill="#2b0a20"/>
+           <g clip-path="url(#gnCAh)">
+             <path d="M -34 -8 L 34 -8 L 34 7 C 14 11 -14 11 -34 7 Z" fill="#fff"/>
+             <ellipse cx="0" cy="45" rx="21" ry="13" fill="#e4566f"/>
+             <path d="M 0 36 L 0 46" stroke="#a7314b" stroke-width="2"/>
+           </g>
+           <path d="M -30 -2 C -14 4 14 4 30 -2 C 31 26 18 44 0 46 C -18 44 -31 26 -30 -2 Z" class="gnl" stroke-width="4"/>
+         </g>
+         <g id="g_m_oh" style="display:none">
+           <path d="M 0 -4 C 14 -4 19 10 19 20 C 19 32 10 40 0 40 C -10 40 -19 32 -19 20 C -19 10 -14 -4 0 -4 Z" fill="#2b0a20"/>
+           <g clip-path="url(#gnCOh)">
+             <path d="M -20 -6 L 20 -6 L 20 4 C 8 7 -8 7 -20 4 Z" fill="#fff"/>
+             <ellipse cx="0" cy="38" rx="12" ry="8" fill="#e4566f"/>
+           </g>
+           <path d="M 0 -4 C 14 -4 19 10 19 20 C 19 32 10 40 0 40 C -10 40 -19 32 -19 20 C -19 10 -14 -4 0 -4 Z" class="gnl" stroke-width="4"/>
+         </g>
+         <g id="g_m_ee" style="display:none">
+           <path d="M -34 -2 C -16 2 16 2 34 -2 C 30 12 16 19 0 19 C -16 19 -30 12 -34 -2 Z" fill="#2b0a20"/>
+           <g clip-path="url(#gnCEe)">
+             <path d="M -36 -6 L 36 -6 L 36 6 C 16 9 -16 9 -36 6 Z" fill="#fff"/>
+             <path d="M -36 22 L 36 22 L 36 12 C 16 10 -16 10 -36 12 Z" fill="#f1eefa"/>
+             <path d="M -12 -4 L -12 7 M 0 -4 L 0 8 M 12 -4 L 12 7" stroke="#c9c2e0" stroke-width="1.5"/>
+           </g>
+           <path d="M -34 -2 C -16 2 16 2 34 -2 C 30 12 16 19 0 19 C -16 19 -30 12 -34 -2 Z" class="gnl" stroke-width="4"/>
+         </g>
+         <g id="g_m_grin" style="display:none">
+           <path d="M -38 -6 C -18 3 18 3 38 -6 C 34 18 18 32 0 32 C -18 32 -34 18 -38 -6 Z" fill="#2b0a20"/>
+           <g clip-path="url(#gnCGrin)">
+             <path d="M -40 -10 L 40 -10 L 40 9 C 20 16 -20 16 -40 9 Z" fill="#fff"/>
+             <path d="M -14 -6 L -13 12 M 0 -6 L 0 13 M 14 -6 L 13 12 M -27 -6 L -26 9 M 27 -6 L 26 9" stroke="#cdc6e4" stroke-width="1.5"/>
+             <ellipse cx="0" cy="33" rx="18" ry="9" fill="#e4566f"/>
+           </g>
+           <path d="M -38 -6 C -18 3 18 3 38 -6 C 34 18 18 32 0 32 C -18 32 -34 18 -38 -6 Z" class="gnl" stroke-width="4"/>
+         </g>
+       </g>
+
+       <!-- moustache (original curled design) -->
+       <g id="g_stache">
+         <path transform="translate(300 238) scale(.88) translate(-200 -198)" d="M200 198 C184 192 162 196 150 206 C140 214 126 212 122 200 C116 216 130 230 152 226 C172 222 190 212 200 211 C210 212 228 222 248 226 C270 230 284 216 278 200 C274 212 260 214 250 206 C238 196 216 192 200 198 Z" fill="#1a1240"/>
+       </g>
+       <g id="g_nose">
+         <path d="M 300 197 C 283 197 279 222 284 233 C 289 244 311 244 316 233 C 321 222 317 197 300 197 Z" fill="url(#gnSkinH)" stroke="#1c1240" stroke-width="3" stroke-linejoin="round"/>
+         <ellipse cx="294" cy="214" rx="4.5" ry="7" fill="#fff" opacity=".45"/>
+         <path d="M 291 236 C 293 238 296 238 297 236 M 303 236 C 304 238 307 238 309 236" class="gnl" stroke-opacity=".4" stroke-width="2"/>
+       </g>
+     </g>
+   </g>
+
+   <!-- forearms + hands in front of the body; wrappers share the shoulder transform -->
+   <g id="g_foreWL"><g id="g_foreL">
+     <g id="g_handL">
+       <g class="hp" data-p="open"><use class="gno" href="#gnHOpen"/><use class="gns" href="#gnHOpen"/><path class="gnf" d="M -9 46 L -10 62 M 1 47 L 1 64 M 10 46 L 11 60"/></g>
+       <g class="hp" data-p="point" style="display:none"><use class="gno" href="#gnHPoint"/><use class="gns" href="#gnHPoint"/></g>
+       <g class="hp" data-p="fist" style="display:none"><use class="gno" href="#gnHFist"/><use class="gns" href="#gnHFist"/><path class="gnf" d="M -8 40 L -8 50 M 1 42 L 1 52 M 10 40 L 10 49"/></g>
+       <g class="hp" data-p="thumb" style="display:none"><use class="gno" href="#gnHThumb"/><use class="gns" href="#gnHThumb"/><path class="gnf" d="M -8 40 L -8 50 M 1 42 L 1 52 M 10 40 L 10 49"/></g>
+     </g>
+     <use class="gno" href="#gnFArm"/><use class="gns" href="#gnFArm"/>
+     <path d="M -17 4 C -21 30 -19 52 -15 64" class="gnhl"/>
+     <use class="gno" href="#gnCuff"/><use href="#gnCuff" fill="url(#gnGold)"/>
+     <path d="M -22 77 L 22 77 M -22 85 L 22 85" stroke="#9a6a0c" stroke-width="2" opacity=".7"/>
+     <path d="M -18 72 L -8 72" stroke="#fff" stroke-width="2.5" opacity=".6" stroke-linecap="round"/>
+   </g></g>
+   <g id="g_foreWR"><g id="g_foreR">
+     <g id="g_handR">
+       <g class="hp" data-p="open"><use class="gno" href="#gnHOpen"/><use class="gns" href="#gnHOpen"/><path class="gnf" d="M -9 46 L -10 62 M 1 47 L 1 64 M 10 46 L 11 60"/></g>
+       <g class="hp" data-p="point" style="display:none"><use class="gno" href="#gnHPoint"/><use class="gns" href="#gnHPoint"/></g>
+       <g class="hp" data-p="fist" style="display:none"><use class="gno" href="#gnHFist"/><use class="gns" href="#gnHFist"/><path class="gnf" d="M -8 40 L -8 50 M 1 42 L 1 52 M 10 40 L 10 49"/></g>
+       <g class="hp" data-p="thumb" style="display:none"><use class="gno" href="#gnHThumb"/><use class="gns" href="#gnHThumb"/><path class="gnf" d="M -8 40 L -8 50 M 1 42 L 1 52 M 10 40 L 10 49"/></g>
+     </g>
+     <use class="gno" href="#gnFArm"/><use class="gns" href="#gnFArm"/>
+     <path d="M -17 4 C -21 30 -19 52 -15 64" class="gnhl"/>
+     <use class="gno" href="#gnCuff"/><use href="#gnCuff" fill="url(#gnGold)"/>
+     <path d="M -22 77 L 22 77 M -22 85 L 22 85" stroke="#9a6a0c" stroke-width="2" opacity=".7"/>
+     <path d="M -18 72 L -8 72" stroke="#fff" stroke-width="2.5" opacity=".6" stroke-linecap="round"/>
+   </g></g>
+  </g>
+ </g>
+ </g>
+</g>
+
+<!-- lamp -->
+<g id="g_lamp">
+ <g class="gnmap" transform="translate(200 -32) scale(.8) translate(-300 0)">
+  <ellipse cx="450" cy="762" rx="95" ry="40" fill="url(#gnLampGlow)"/>
+  <ellipse cx="450" cy="786" rx="70" ry="7" fill="#000" opacity=".35"/>
+  <path d="M 494 744 C 522 732 526 764 498 762" fill="none" stroke="#1c1240" stroke-width="12" stroke-linecap="round"/>
+  <path d="M 494 744 C 522 732 526 764 498 762" fill="none" stroke="url(#gnGold)" stroke-width="6" stroke-linecap="round"/>
+  <path d="M 432 770 L 468 770 L 476 784 L 424 784 Z" fill="url(#gnGold)" stroke="#1c1240" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M 412 743 C 398 739 392 732 384 722 C 381 717 388 714 392 719 C 400 729 412 734 424 736 Z" fill="url(#gnGold)" stroke="#1c1240" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M 404 748 C 410 774 490 774 496 748 C 490 732 410 732 404 748 Z" fill="url(#gnGold)" stroke="#1c1240" stroke-width="3.2" stroke-linejoin="round"/>
+  <path d="M 426 737 C 428 721 472 721 474 737 Z" fill="url(#gnGold)" stroke="#1c1240" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="450" cy="717" r="5.5" fill="url(#gnGold)" stroke="#1c1240" stroke-width="2.5"/>
+  <path d="M 416 752 C 430 760 470 760 484 752" fill="none" stroke="#8a5a06" stroke-opacity=".5" stroke-width="2.5"/>
+  <ellipse id="g_glint" cx="430" cy="745" rx="9" ry="3.5" fill="#fff" opacity=".75"/>
+ </g>
+</g>
+</svg>

@@ -1,0 +1,6 @@
+# raw exports, older drafts and unused recordings stay on this computer
+/stock/
+/genie-v2/
+/build/old/
+/build/dl/
+__pycache__/
